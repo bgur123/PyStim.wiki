@@ -5,10 +5,10 @@ PyStim is a Python based stimulus generation and presentation platform currently
 ## Stimulus information
 Stimuli are organized into different objects or parts.
 
-### Routine (a routine)
+### Routine (PyStimRoutine)
 This defines the whole stimulus which can be composed of an arbitrary number of epochs.
 
-### StimEpoch (an epoch)
+### StimEpoch (PyStimEpoch)
 This defines an epoch stimulus. Initializes the desired PsychoPy object and computes the necessary variables.
 
 ### Randomization
