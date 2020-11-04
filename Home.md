@@ -1,6 +1,8 @@
 # PyStim Wiki
 
-PyStim is a Python based stimulus generation and presentation platform currently used for 2-photon experiments in the [Marion Silies lab](https://ncl-idn.biologie.uni-mainz.de/). 
+PyStim is a Python based stimulus generation and presentation platform currently used for 2-photon experiments in the [Marion Silies lab](https://ncl-idn.biologie.uni-mainz.de/) (for now just Burak Gür and students :)). 
+
+## Table of Contents
 
 ## Stimulus information
 Stimuli are organized into different objects or parts.
