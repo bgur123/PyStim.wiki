@@ -8,3 +8,5 @@ There are currently 4 conditions for randomization defined by an integer (define
 | 1 | Randomize with background epoch (defined as epoch 1) always present | 
 | 2 | Randomize all epochs |
 | 3 | No randomization with background epoch (defined as epoch 1) always present |
+
+![Randomization conditions summary](https://github.com/bgur123/PyStim/blob/main/media/wiki_pics/png/Randomization.png)
