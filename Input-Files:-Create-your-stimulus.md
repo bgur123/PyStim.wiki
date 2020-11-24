@@ -18,5 +18,12 @@ Here we will use the word `parameter`:
 
 Before changing the parameters, we need to make sure that we actually **understand** how they affect our stimulus. Then we can ask ourselves why changing this parameter is important for answering scientific your question, and how should it be changed systematically in order to get a better answer? 
 
-We can define which parameters does each stimulus type have by creating a `stim_info.txt` file.
+We can define which parameters does each stimulus type has by creating a `stim-info.txt` file for each stimulus type (e.g. _"stim-info_gratings.txt"_). In this file, the first row depicts the stimulus type (e.g. grating) and the following rows define the parameters (shortened with `param` followed by its number). When we define the parameters we should follow the following organization:
+| Column 1 | Column 2 | Column 3 |
+| ----------- | ----------- | ----------- |
+| Parameter ID | Description | Data type |
 
+- In the stim_info.txt files the columns are separated by a _tab_ key (text-wise: "\t") and rows are separated by an _enter_ key (text-wise: "\n"). 
+- Data types here are important for correct usage of these values in the code. Check [here](https://www.w3schools.com/python/python_datatypes.asp) for more explanation on Python data types.
+
+![Stim info](https://github.com/bgur123/PyStim/blob/main/media/wiki_pics/png/info_file.png)
