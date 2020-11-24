@@ -1,6 +1,4 @@
 # Creating the stimulus
-All stimuli have certain **properties**. For example, a sinusoidal grating will have a certain contrast, a mean luminance, and some spatio-temporal properties (wavelength, velocity etc.).
-
 To generate our stimulus of interest we need our program to understand which type of stimulus do we want to present (a grating, a bar, a moving edge, etc.) and what are the properties of this stimulus (contrast, speed, width, etc.).
 
 We may also want to present different types of stimuli in sequence. In order to achieve stimuli in PyStim are organized into `routines` and `epochs`. The wording `routine` is inspired by PsychoPy but used in a slightly different manner here.
@@ -12,11 +10,12 @@ We may also want to present different types of stimuli in sequence. In order to 
 
 
 ### How do we encode stimulus properties?
+Each epoch within a routine consists of a single stimulus type. In order to define this stimulus type, we need to first define which properties it should have. What are the names of these properties (contrast, luminance, speed, etc.) and the kind of values we can assign them to (a number, a string, a boolean, etc.)? Afterward, we will assign values (contrast = 100, speed = 30, etc.) to these properties while creating our routine.
 Here we will use the word `parameter`:
 - `Parameters` define a certain property of our stimulus. (e.g. `contrast` of a grating)
 - They can be modified according to our needs. (e.g. `contrast` can be set to `100` or `50`)
 
-Before changing the parameters, we need to make sure that we actually **understand** how they affect our stimulus. Then we can ask ourselves why changing this parameter is important for answering scientific your question, and how should it be changed systematically in order to get a better answer? 
+>Before changing the parameters, we need to make sure that we actually **understand** how they affect our stimulus. Then we can ask ourselves why changing this parameter is important for answering scientific your question, and how should it be changed systematically in order to get a better answer? 
 
 We can define which parameters does each stimulus type has by creating a `stim-info.txt` file for each stimulus type (e.g. _"stim-info_gratings.txt"_). In this file, the first row depicts the stimulus type (e.g. grating) and the following rows define the parameters (shortened with `param` followed by its number). When we define the parameters we should follow the following organization:
 | Column 1 | Column 2 | Column 3 |
