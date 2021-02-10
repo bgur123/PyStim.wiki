@@ -1,8 +1,15 @@
 An important aspect of stimulation is to make sure that the stimulus we generated is presented (projected in our case) correctly in terms of it's position and size on the screen. Furthermore, to use degrees(°) of visual angle while defining our stimuli, we need to tell PsychoPy some necessary information. Also our Dlp pixels are not squares so we need to tell this to PsychoPy.
 
+* First of all we need to create a "monitor" in PsychoPy in order to configure our settings: [explained here](#monitor)
 * Stimulus image should **fit perfectly** to the screen. To do this we need to [change the size](#pixS) and [position](#pos) of the projected image.
 * PsychoPy needs some information to calculate the **visual angle**. More on how to do this [here](#deg).
 * Tell PsychoPy that our pixels are not squares: [scale the stimulus](#view_scale).
+
+<a name="monitor"></a>
+### Monitors
+1. Open the PsychoPy desktop app.
+2. Go to Monitor Center (Tools menu)
+3. Create a monitor, this should be the one that DLP will use to present images.
 
 <a name="pos"></a>
 ### Centering the stimulus
