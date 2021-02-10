@@ -1,15 +1,29 @@
-An important aspect of stimulation is to make sure that the stimulus we generated is presented (projected in our case) correctly in terms of it's position on the screen (centered on the screen) and size (covering full screen which corresponds to a certain degree of visual angle). 
+An important aspect of stimulation is to make sure that the stimulus we generated is presented (projected in our case) correctly in terms of it's position and size on the screen. Furthermore, to use degrees(°) of visual angle while defining our stimuli, we need to tell PsychoPy some necessary information. Also our Dlp pixels are not squares so we need to tell this to PsychoPy.
 
-Position on the screen 
-* `Distance to the screen` and `Screen width` are required to calculate the visual angle -> explained [here](#deg)
-* The `pixel size` of our stimulus area -> explained [here](#pixS)
+* Stimulus image should **fit perfectly** to the screen. To do this we need to [change the size](#pixS) and [position](#pos) of the projected image.
+* PsychoPy needs some information to calculate the **visual angle**. More on how to do this [here](#deg).
+* Tell PsychoPy that our pixels are not squares: [scale the stimulus](#view_scale).
+
+<a name="pos"></a>
+### Centering the stimulus
+1. Go to `"view_settings.txt"` under PyStim>stimuli
+2. Change the `stim_pos_x` or `stim_pox_y` to center the stimulus
+3. Adjust the size if necessary ([here](#pixS))
+4. Repeat until the stimulus image fills the entire screen
 
 <a name="pixS"></a>
-### Figuring out the positions we need
+### Pixel sizes
+We want the projected image to fit perfectly on the screen. To achieve this you need to project a stimulus on the screen and change the pixel sizes of X and Y dimensions so that the stimulus fits perfectly on the screen. The steps required for this are:
+1. Project any non-dark stimulus using Dlp to the screen (not dark so you can actually see the edges where the stimulus image ends)
+2. If the projected stimulus doesn't completely fill the screen, increase the  corresponding dimension's pixel size via: go to the PsychoPy Monitor Center (Tools menu in the app) -> select the monitor that is used (This has to correspond to the Dlp) -> change the pixel sizes (width or height)
+3. If the projected stimulus is bigger than the screen, then decrease the corresponding dimension's pixel size.
+4. Repeat this until you reach the perfect pixel sizes that fills the screen completely.
+Note for this process: You might need to adjust the positions simultaneously since you can only increase or decrease the size of the image in one direction. 
 
+Note for Dlp: Dlp pixels are not square so that is why we need 1:2 pixel size ratio to fill the otherwise square screen. More on this [here](#view_scale).
 
 <a name="deg"></a>
-### Calculating the visual angles covered by the screen
+### The visual angles covered by the screen
 We can change the size of our stimuli easily by giving inputs to PyschoPy stimulus generation functions. For example, we can write a code that simply says: "draw me a 20° circle in the middle of the screen". In order for PsychoPy to create the desired stimuli, it needs to understand the size of our stimulus screen in terms of visual angles (degrees). We calculate this using the subject's (fly's) distance to the screen and the width of the screen.
 1. Measure the fly's distance to the center of the screen
 2. Measure the width (height should be the same since it is a square)
@@ -17,7 +31,12 @@ We can change the size of our stimuli easily by giving inputs to PyschoPy stimul
 4. Calculate the visual angle (done in the PyStim code *psyTools.py > setup_params()* )
 
 
-
+<a name="view_scale"></a>
+### Scaling the stimulus for non-square pixel sizes
+Since Dlps have non-square pixels we need to tell PsychoPy to scale our stimulus accordingly since by default it assumes that all pixels are squares.
+1. Go to `"view_settings.txt"` under PyStim>stimuli
+2. Change the `view_scale_x` or `view_scale_y` to scale the stimulus
+Currently this x scale is 1 and y is 0.5 since our Dlp has 1:2 ratio of pixel edge size.
 
 
 
