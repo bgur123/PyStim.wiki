@@ -1,6 +1,6 @@
 After each experiment 3 output files will be generated automatically. One is for further analysis in python (.pickle), another on is for MATLAB (.mat) and the last one is just a .txt file to use flexibly in downstream analyses.
 
-Output files provide information about your stimulus and also have the imaging (T-series) frame information from the imaging computer so that you can align your stimulus and imaging. These fies have the organization like:
+Output files provide information about your stimulus and also have the imaging (T-series) frame information from the imaging computer so that you can align your stimulus and imaging. This information is sampled throughout the experiment in different rows with a sampling rate of ideally matching the monitor refresh rate. Column names provide information about the parameter sampled. An example is:
 
 <html xmlns:v="urn:schemas-microsoft-com:vml"
 xmlns:o="urn:schemas-microsoft-com:office:office"
