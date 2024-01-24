@@ -1,4 +1,5 @@
 # Creating the stimulus
+`PyStim/stimuli` contains stimulus info and stimulus input files. All available stimulus types can be seen by their respective stim_info file under `PyStim/stimuli/stim_info`. `PyStim/helper.py` is the module where the stimuli are coded and can be matched with their stim_info.txt file.
 
 ### General structure of a stimulus: Routines and epochs
 To generate our stimulus of interest we need our program to understand which type of stimulus do we want to present (a grating, a bar, a moving edge, etc.) and what are the properties of this stimulus (contrast, speed, width, etc.).
@@ -33,11 +34,14 @@ We can define which parameters does each stimulus type has by creating a `stim-i
 
 Stimulus input files will be read by PyStim to generate the stimulus routine you want as you're running the experiment. 
 
-Stimulus input files are organized the following way :
+Stimulus input files are organized and related to the info file in the following way:
+
+![Stim info](https://github.com/bgur123/PyStim/blob/main/media/wiki_pics/png/input_info_files.png)
 
 
 - In the stim_input_.txt files the columns are separated by a _tab_ key (text-wise: "\t") and rows are separated by an _enter_ key (text-wise: "\n"). 
 
 Tip: You can open the .txt files in excel and modify and then save all fields as text to save again as a .txt so that PyStim can read them.
 
+There are already generated input files located in the PyStim/stimuli folder.
 
