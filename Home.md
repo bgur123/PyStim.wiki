@@ -19,11 +19,11 @@ Functions for stimuli are located in `PyStim/helper.py`.
 Functions depicting the monitor settings and calculating further parameters are in `PyStim/psyTools.py`.
 
 ### Present the stimulus
-
+[Communication with the imaging computer during the experiment.](https://github.com/bgur123/PyStim/wiki/Communication-with-the-imaging-computer)
 
 Functions for initializing stimuli are located in `PyStim/helper.py`.
 Functions for running the stimuli are in `PyStim/psyTools.py`. 
-Functions for communicating with the NiDAQ are in `PyStim/nidaqTools.py`.
+Functions for communicating through the NiDAQ with the imaging computer are in `PyStim/nidaqTools.py`.
 
 ### Save stimulus output files.
 * [Information about the output files.](https://github.com/bgur123/PyStim/wiki/Output-Files:-Save-what-happened)
