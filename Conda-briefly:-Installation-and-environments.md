@@ -15,8 +15,6 @@
 <a name="Env"></a>
 ## 2. Setting up an environment
 
-
-
 - Mostly, you will make use of **python packages** in your analysis workflow.
 - Most python packages are made using other python packages :) And they depend on certain versions of these packages (called **Dependencies**, check the figure below).
 - Different computers might have different versions of certain packages and even different versions of Python installed.(2.7 or 3.7, for example)
@@ -66,31 +64,23 @@ This means that you have successfully installed conda.
 
 Now you will type things in the terminal in order to create a new environment and install the required packages in it. Type the following:
 
-*$conda create -n python_intro_course_environment*
+*$conda create -n PyStim*
 
-This will create a new environment named "python_intro_course_environment (name is determined with whatever follows the '-n' within that line of code). We now created the environment but we're not inside yet so let's go in this environment by  typing:
+This will create a new environment named "PyStim (name is determined with whatever follows the '-n' within that line of code). We now created the environment but we're not inside yet so let's go in this environment by  typing:
 
-*$conda activate python_intro_course_environment*
+*$conda activate PyStim*
 
-Are we in? We can check it by looking at the leftmost part of the command line. It should show (python_intro_course_environment).
+Are we in? We can check it by looking at the leftmost part of the command line. It should show (PyStim).
 
-Now let's install Jupyter Notebook package. First let's search if there is any package named jupyter. 
+Now let's install the required packages (*$conda install PACKAGE-NAME)*:
+* First install the Python version suggested by PsychoPy and the PscyhoPy package using pip following the instructions[here](https://www.psychopy.org/download.html#pip-install).
+* Then install the following packages
+* [numpy](https://numpy.org/install/)
+* scipy
+* pickle
+* h5py
 
-*$conda search jupyter*
-
-It will give us a bunch of different jupyter packages but we don't need to worry about which ones to install since conda takes care of that automatically. The command for installing a package with conda is "install".
-
-*$conda install jupyter*
-
-after that we can run jupyter notebook:
-
-*$jupyter notebook*
-
-It should open up a browser which will show you some directories that are located in your computer. Here navigate to the directory where you downloaded our course material.
-
-<a name="Env"></a>
-
-2.3 Using the terminal: Windows
+alternatively you can use the .yml file provided in the repository: [PyStim-environment.yml](https://github.com/bgur123/PyStim/blob/main/environment/PyStim-environment.yml). Just type this in the command line `conda env create -f environment.yml`
 
 
 
