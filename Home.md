@@ -9,7 +9,7 @@ Welcome to **PyStim** - Python-based stimulus generation and presentation platfo
 ## How to use it?
 Now you're ready to use PyStim. Follow the instructions in [Run a PyStim experiment wiki page](https://github.com/bgur123/PyStim/wiki/Run-a-PyStim-experiment).
 
-## Detailed information and functions used.
+## Detailed information and functions used
 ### Create and read stimulus and monitor information and generate routine and epochs
 * [Generate your stimuli: stimulus input files.](https://github.com/bgur123/PyStim/wiki/Input-Files:-Create-your-stimulus)
 * [Randomization options.](https://github.com/bgur123/PyStim/wiki/Randomization)
