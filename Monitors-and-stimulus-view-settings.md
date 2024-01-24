@@ -4,6 +4,7 @@ An important aspect of stimulation is to make sure that the stimulus we generate
 * Stimulus image should **fit perfectly** to the screen. To do this we need to [change the size](#pixS) and [position](#pos) of the projected image.
 * PsychoPy needs some information to calculate the **visual angle**. More on how to do this [here](#deg).
 * Tell PsychoPy that our pixels are not squares: [scale the stimulus](#view_scale).
+* Check all parameters while running PyStim: [run parameters](#rp).
 
 <a name="monitor"></a>
 ### Monitors
@@ -45,5 +46,18 @@ Since Dlps have non-square pixels we need to tell PsychoPy to scale our stimulus
 2. Change the `view_scale_x` or `view_scale_y` to scale the stimulus
 Currently this x scale is 1 and y is 0.5 since our Dlp has 1:2 ratio of pixel edge size.
 
+<a name="rp"></a>
+#### Run parameters
+While you're running the PyStim, you'll see a UI that shows the run options (after selecting the stimulus input file). Here are these parameters:
+1. `Monitor settings`: Pick the monitor you created following the instructions [here](#monitor).
+2. `use DLP`: check this box if you're using DLP (light projector at Silies lab)
+3. `use NIDAQ`: check this box if you're starting an experiment where the information needs to be exchanged between the two photon microscope and the stimulus computer (e.g. trigger needs to come from the two photon microscope via NIDAQ).
+4. `Refresh rate`: Check the refresh rate of your monitor from the settings in your computer. Make sure it matches here.
+5. `Stim win pos X`: Make sure these are correct. Explained [here](#pos).
+6. `Stim win pos Y`: Make sure these are correct. Explained [here](#pos).
+7. `Stim units`: we use degrees.
+8. `use warper`: if you want to use the perspective correction check this box.
+9. `view scale X`: check the section [scale the stimulus](#view_scale).
+10. `view scale Y`: check the section [scale the stimulus](#view_scale).
 
 
